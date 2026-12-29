@@ -1,3 +1,4 @@
+const { setTimeout: delay } = require('node:timers/promises');
 
 /**
  * Waits until the content of the page stops changing.
@@ -16,7 +17,7 @@ module.exports.waitTillHTMLRendered = async function (page) {
   let isHTMLStabilized = false;
 
   while (!isHTMLStabilized) {
-    await page.waitForTimeout(pollingIntervalMsecs);
+    await delay(pollingIntervalMsecs);
     const currentHTMLSize = (await page.content()).length;
 
     if (currentHTMLSize === previousHTMLSize) {

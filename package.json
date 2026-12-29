@@ -99,9 +99,9 @@
     "jest-transform-stub": "^2.0.0",
     "postcss": "8.4.31",
     "postcss-pxtorem": "^6.0.0",
-    "puppeteer": "^13.5.1",
+    "puppeteer": "^24.43.1",
     "regenerator-runtime": "0.13.1",
-    "rollup": "2.79.2",
+    "rollup": "2.80.0",
     "rollup-plugin-babel": "^4.4.0",
     "rollup-plugin-commonjs": "^9.2.1",
     "rollup-plugin-node-builtins": "^2.1.2",
@@ -142,7 +142,10 @@
     "regenerator-runtime": "0.13.1",
     "ansi-regex": "^5.0.1",
     "eslint": "^8.11.0",
-    "rollup": "2.79.2"
+    "@yext/rtf-converter": {
+      "markdown-it": "^14.4.1"
+    },
+    "rollup": "2.80.0"
   },
   "jest": {
     "bail": 0,
