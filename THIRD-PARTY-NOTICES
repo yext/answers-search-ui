@@ -1949,7 +1949,8 @@ The following NPM packages may be included in this product:
 
  - cssesc@3.0.0
  - emoji-regex@8.0.0
- - uc.micro@1.0.6
+ - punycode.js@2.3.1
+ - uc.micro@2.1.0
 
 These packages each contain the following license and notice below:
 
@@ -2187,7 +2188,7 @@ SOFTWARE.
 
 The following NPM package may be included in this product:
 
- - entities@2.1.0
+ - entities@4.5.0
 
 This package contains the following license and notice below:
 
@@ -4403,7 +4404,7 @@ THE SOFTWARE.
 
 The following NPM package may be included in this product:
 
- - linkify-it@3.0.3
+ - linkify-it@5.0.5
 
 This package contains the following license and notice below:
 
@@ -4786,7 +4787,7 @@ OTHER DEALINGS IN THE SOFTWARE.
 
 The following NPM package may be included in this product:
 
- - markdown-it@12.3.2
+ - markdown-it@14.4.1
 
 This package contains the following license and notice below:
 
@@ -4848,7 +4849,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 The following NPM package may be included in this product:
 
- - mdurl@1.0.1
+ - mdurl@2.1.0
 
 This package contains the following license and notice below:
 

@@ -1,5 +1,9 @@
 import RichTextFormatter from '../../../src/core/utils/richtextformatter';
 
+it('keeps smart quotes disabled in the Markdown parser bundled with the RTF converter', () => {
+  expect(RichTextFormatter.format('A "quote"')).toContain('<p>A &quot;quote&quot;</p>');
+});
+
 describe('adds cta-type data attribute to links', () => {
   it('adds attribute correctly', () => {
     const richText =
