@@ -7,7 +7,7 @@ import TranslationProcessor from '../../core/i18n/translationprocessor';
 import { parseLocale } from '../../core/utils/i18nutils';
 
 /**
- * HandlebarsRenderer is a wrapper around the nativate handlebars renderer.
+ * HandlebarsRenderer is a wrapper around the native handlebars renderer.
  * @extends Renderer
  */
 export default class HandlebarsRenderer extends Renderer {

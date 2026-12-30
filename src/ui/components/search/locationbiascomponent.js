@@ -32,7 +32,7 @@ export default class LocationBiasComponent extends Component {
     super({ ...DEFAULT_CONFIG, ...config }, systemConfig);
 
     /**
-     * Recieve updates from storage based on this index
+     * Receive updates from storage based on this index
      * @type {StorageKey}
      */
     this.core.storage.registerListener({

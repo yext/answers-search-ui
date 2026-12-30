@@ -324,7 +324,7 @@ export default class GeoLocationComponent extends Component {
 
   /**
    * Given a position, construct a Filter object
-   * @param {Postition} position The position
+   * @param {Position} position The position
    * @returns {Filter}
    * @private
    */

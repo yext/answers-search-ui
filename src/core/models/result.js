@@ -97,7 +97,7 @@ export default class Result {
     this.callsToAction = data.callsToAction || [];
 
     /**
-     * Determines if an accordian result should be collapsed by default
+     * Determines if an accordion result should be collapsed by default
      * @type {boolean}
      */
     this.collapsed = data.collapsed === undefined ? true : data.collapsed;

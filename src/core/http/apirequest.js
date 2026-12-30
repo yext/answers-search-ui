@@ -120,7 +120,7 @@ export default class ApiRequest {
   }
 
   sanitizeParams (params = {}) {
-    // Remove any paramaters whos value is `undefined`.
+    // Remove any parameters whose value is `undefined`.
     //
     // NOTE(billy) Probably better to be explicit about how to handle this at the request building level,
     // but I can't see any cases where we'd ever want to send 'undefined' as a value to the server.

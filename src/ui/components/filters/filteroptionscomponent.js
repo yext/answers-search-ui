@@ -593,7 +593,7 @@ export default class FilterOptionsComponent extends Component {
   }
 
   /**
-   * Returns the starting index of first occurance of the (string) filter in
+   * Returns the starting index of first occurrence of the (string) filter in
    * the (string) option, or -1 if not present
    * @returns {number}
    * @private

@@ -6,7 +6,7 @@
  * @param {Array<any>} arr array to be grouped
  * @param {Function} keyFunc function that evaluates what key to give an array element.
  * @param {Function} valueFunc function that evaluates what value to give an array element.
- * @param {Object} intitial the initial object to add to, defaulting to {}
+ * @param {Object} initial the initial object to add to, defaulting to {}
  * @returns {Object}
  */
 export function groupArray (arr, keyFunc, valueFunc, initial) {

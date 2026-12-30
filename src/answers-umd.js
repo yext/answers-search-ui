@@ -377,7 +377,7 @@ class Answers {
    * AFTER all components have been added to the page. Trying to do this with a regular
    * onCreate relies on the SearchBar having some sort of async behavior to move the execution
    * of the search to the end of the call stack. For instance, relying on promptForLocation
-   * being set to true, which adds additional Promises that will delay the exeuction.
+   * being set to true, which adds additional Promises that will delay the execution.
    *
    * We need to guarantee that the searchOnLoad happens after the onReady, because certain
    * components will update values in storage in their onMount/onCreate, which are then expected

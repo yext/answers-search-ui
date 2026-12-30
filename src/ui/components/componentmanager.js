@@ -25,7 +25,7 @@ export default class ComponentManager {
     this._componentRegistry = componentRegistry;
 
     /**
-     * A counter for the id the give to the next component that is created.
+     * A counter for the id to give to the next component that is created.
      */
     this._componentIdCounter = 0;
 
@@ -188,7 +188,7 @@ export default class ComponentManager {
 
   /**
    * Remove the component with the given name
-   * @param {string} name The name of the compnent to remove
+   * @param {string} name The name of the component to remove
    */
   removeByName (name) {
     const component = this._activeComponents.find(c => c.name === name);
@@ -217,7 +217,7 @@ export default class ComponentManager {
 
   /**
    * Returns the number of active components
-   * @returns {number} The number of active componets
+   * @returns {number} The number of active components
    */
   getNumActiveComponents () {
     return this._activeComponents.length;
