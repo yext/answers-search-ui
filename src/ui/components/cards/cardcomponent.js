@@ -80,12 +80,12 @@ export default class CardComponent extends Component {
   }
 
   /**
-   * A click handler for links in a Rich Text attriubte. When such a link is
+   * A click handler for links in a Rich Text attribute. When such a link is
    * clicked, an {@link AnalyticsEvent} needs to be fired.
    *
    * @param {MouseEvent} event The click event.
    * @param {string} fieldName The name of the Rich Text field used in the
-   *                           attriubte.
+   *                           attribute.
    */
   _handleRtfClickAnalytics (event, fieldName) {
     const ctaType = event.target.dataset.ctaType;

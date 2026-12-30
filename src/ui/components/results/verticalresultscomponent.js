@@ -104,7 +104,7 @@ class VerticalResultsConfig {
       showFieldNames: defaultConfigOption(config, ['appliedFilters.showFieldNames', 'showFieldNames'], false),
 
       /**
-       * Any fieldIds in hiddenFields will be hidden from the list of appied filters.
+       * Any fieldIds in hiddenFields will be hidden from the list of applied filters.
        * @type {Array<string>}
        */
       hiddenFields: defaultConfigOption(config, ['appliedFilters.hiddenFields', 'hiddenFields'], ['builtin.entityType']),

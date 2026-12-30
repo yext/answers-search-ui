@@ -327,7 +327,7 @@ export default class SearchComponent extends Component {
     this._voiceSearchEnabled = config.voiceSearch?.enabled;
 
     /**
-     * Once voice search has activited, this value determines the length of silence in milliseconds
+     * Once voice search has activated, this value determines the length of silence in milliseconds
      * needed to trigger an automatic voice search
      */
     this._silenceThresholdToSearch = config.voiceSearch?.silenceThresholdToSearch || 1500;

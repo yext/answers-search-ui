@@ -181,7 +181,7 @@ export default class Core {
 
   /**
    * @returns {boolean} A boolean indicating if the {@link Core} has been
-   *                    initailized.
+   *                    initialized.
    */
   isInitialized () {
     return !!this._coreLibrary;
@@ -568,7 +568,7 @@ export default class Core {
    * Given an input, provide a list of suitable filters for autocompletion
    *
    * @param {string} input  the string to search for filters with
-   * @param {object} config  the config to serach for filters with
+   * @param {object} config  the config to search for filters with
    * @param {string} config.namespace  the namespace to use for the storage key
    * @param {string} config.verticalKey the vertical key for the config
    * @param {object} config.searchParameters  the search parameters for the config v2

@@ -34,7 +34,7 @@ export default class Component {
     this.name = config.name || this.constructor.type;
 
     /**
-     * Cache the options so that we can propogate properly to child components
+     * Cache the options so that we can propagate properly to child components
      * @type {Object}
      */
     this._config = config;
@@ -159,7 +159,7 @@ export default class Component {
     this._isMounted = false;
 
     /**
-     * A local reference to the callback, thats used to transform the internal data
+     * A local reference to the callback, that's used to transform the internal data
      * models of the components, before it gets applied to the component state.
      * By default, no transformation happens.
      * @type {function}

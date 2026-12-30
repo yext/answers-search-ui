@@ -8,7 +8,7 @@ import FilterNode from './filternode';
  * A CombinedFilterNode represents a combined filter.
  * A combined filter is a set of filters combined with a {@link FilterCombinators}
  * ($and or $or). Since a combined filter is just a set of other filters,
- * it does not have its own {@link FilterMetadata}, and its filter is dervied from
+ * it does not have its own {@link FilterMetadata}, and its filter is derived from
  * its children.
  */
 export default class CombinedFilterNode extends FilterNode {

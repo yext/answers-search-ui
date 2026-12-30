@@ -367,7 +367,7 @@ export default class AutoCompleteComponent extends Component {
 
   /**
    * onCreate is triggered when the component is constructed from the framework.
-   * Once we're initalized, we wire up all of our user interactions
+   * Once we're initialized, we wire up all of our user interactions
    */
   onCreate () {
     // Use the context of the parent component to find the input node.
@@ -457,7 +457,7 @@ export default class AutoCompleteComponent extends Component {
    * If no value provided, we'll try to find it based on the selection indexes.
    */
   updateQuery (optValue) {
-    // Only want to update the query string if theres a value.
+    // Only want to update the query string if there's a value.
     // If one is provided, great.
     // Otherwise, lets try to find it from the current selection in the results.
     if (optValue === undefined) {

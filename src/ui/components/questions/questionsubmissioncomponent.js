@@ -186,8 +186,8 @@ const DEFAULT_CONFIG = {
 
 /**
  * QuestionSubmissionComponent is a component that creates a form
- * thats displayed whenever a query is run. It enables the user
- * to submit questions that they cant find the answer for.
+ * that's displayed whenever a query is run. It enables the user
+ * to submit questions that they can't find the answer for.
  */
 export default class QuestionSubmissionComponent extends Component {
   constructor (config = {}, systemConfig = {}) {
@@ -260,7 +260,7 @@ export default class QuestionSubmissionComponent extends Component {
 
   /**
    * validationConfig contains a bunch of rules
-   * that are used to validate aginst configuration provided by the user
+   * that are used to validate against configuration provided by the user
    */
   validateConfig () {
     if (this._config.entityId === null || this._config.entityId === undefined) {
@@ -271,7 +271,7 @@ export default class QuestionSubmissionComponent extends Component {
   }
 
   beforeMount () {
-    // Avoid mounting the component if theres no data
+    // Avoid mounting the component if there's no data
     // Note, 1 because `config` is always part of the state.
     return Object.keys(this.getState()).length > 1;
   }
@@ -345,7 +345,7 @@ export default class QuestionSubmissionComponent extends Component {
   }
 
   /**
-   * bindFormToggle handles expanding and mimimizing the component's form.
+   * bindFormToggle handles expanding and minimizing the component's form.
    * @param {HTMLElement} triggerEl
    */
   bindFormToggle (triggerEl) {
@@ -362,7 +362,7 @@ export default class QuestionSubmissionComponent extends Component {
   }
 
   /**
-   * Takes the form, and builds a object that represents the input names
+   * Takes the form, and builds an object that represents the input names
    * and text fields.
    * @param {HTMLElement} formEl
    * @returns {object}

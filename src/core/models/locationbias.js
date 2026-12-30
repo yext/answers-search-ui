@@ -9,7 +9,7 @@ import SearchStates from '../storage/searchstates';
 export default class LocationBias {
   constructor (data) {
     /**
-     * The location bias accuracy which are IP, DEVICE and UNKNWON
+     * The location bias accuracy which are IP, DEVICE and UNKNOWN
      * @type {string}
      */
     this.accuracy = data.accuracy || null;

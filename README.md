@@ -61,7 +61,7 @@
 
 The Answers Javascript API Library does not need to be installed locally. Instead, it can be used
 with script tags on a webpage. The instructions below explain how to do this; they will walk you through
-adding the Answers stylesheet, JS library, and an intialization script to an HTML page.
+adding the Answers stylesheet, JS library, and an initialization script to an HTML page.
 After doing this, you can view your page in the browser.
 
 Include the Answers CSS
@@ -530,14 +530,14 @@ ANSWERS.addComponent('SearchBar', {
     // Optional, a string array of custom prompts to include in the autocomplete dropdown.
     customPrompts: []
   },
-  // Optional, options for loading indicator on seachbar
+  // Optional, options for loading indicator on searchbar
   loadingIndicator: {
-    // Optional, whether to include a loading indicator on seachbar
+    // Optional, whether to include a loading indicator on searchbar
     display: false,
     // Optional, use custom icon url instead of the default loading indicator animation
     iconUrl: ""
   },
-  // Optional, options for voice search feature on seachbar
+  // Optional, options for voice search feature on searchbar
   voiceSearch: {
     // Optional, whether or not voice search is enabled
     enabled: false,
@@ -868,7 +868,7 @@ across all configured verticals, with one section per vertical.
 ANSWERS.addComponent('UniversalResults', {
   // Required, the selector for the container element where the component will be injected
   container: '.universal-results-container',
-  // Settings for the applied filters bar in the results header. These settings can be overriden in the
+  // Settings for the applied filters bar in the results header. These settings can be overridden in the
   // "config" option below on a per-vertical basis.
   appliedFilters: {
     // If true, show any applied filters that were applied to the universal search. Defaults to true
@@ -945,7 +945,7 @@ ANSWERS.addComponent('UniversalResults', {
 
 ## Vertical Results Component
 
-The Vertical Results component shares all the same configurations from Universal Results, but you don't need to specifiy a config or context. You may limit the number of search results returned, with a maximum of 50.
+The Vertical Results component shares all the same configurations from Universal Results, but you don't need to specify a config or context. You may limit the number of search results returned, with a maximum of 50.
 
 You define all the options at the top level object.
 
@@ -2242,7 +2242,7 @@ ANSWERS.init({
 
 ## Custom Data Transforms
 
-If you want to mutate the data thats provided to the render/template before it gets rendered,
+If you want to mutate the data that's provided to the render/template before it gets rendered,
 you can use the `transformData` hook.
 
 All properties and values that you return from here will be accessible from templates.
@@ -2252,7 +2252,7 @@ All properties and values that you return from here will be accessible from temp
 ANSWERS.addComponent('SearchBar', {
   container: '.search-container',
   transformData: (data) => {
-    // Extend/overide the data object
+    // Extend/override the data object
     return Object.assign({}, data, {
       title: data.title.toLowerCase()
     })
@@ -2296,8 +2296,8 @@ a template string to an entry in the Answers handlebars renderer.
 The default handlebars renderer uses a mapping from template name strings to
 handlebars template strings. If, while trying to register a template, the
 template name does not exist, a new template entry is created. If the name
-already exists, the current template for the template name is overriden. This
-allows you override default template names.
+already exists, the current template for the template name is overridden. This
+allows you to override default template names.
 
 For example:
 ```js
@@ -2437,7 +2437,7 @@ You may send analytics from external code with the below interface.
 
 ## Custom Analytics Using Data Attributes
 
-You may add additional, custom analytic events to templates using certain data attributes. Click analytics can be attached to an element by adding the `data-eventtype` attribute to the element you want to track clicks for. The provided string should be the type of the analytics event. You can optionally include metadata inside the `data-eventoptions` attribute, in a JSON format. Whenever the element is clicked, an analtyics event with that data will be sent to the server.
+You may add additional, custom analytic events to templates using certain data attributes. Click analytics can be attached to an element by adding the `data-eventtype` attribute to the element you want to track clicks for. The provided string should be the type of the analytics event. You can optionally include metadata inside the `data-eventoptions` attribute, in a JSON format. Whenever the element is clicked, an analytics event with that data will be sent to the server.
 
 ```html
 <button class="driving-directions-button"
@@ -2619,7 +2619,7 @@ The SDK uses the Performance API, via `window.performance.mark()`, to create per
 
 3. `'yext.answers.verticalQueryResponseReceived'` called immediately after a vertical query response is received
 
-4. `'yext.answers.verticalQueryResponseRendered'` called after a vertial query is finished, and all components have finished rendering
+4. `'yext.answers.verticalQueryResponseRendered'` called after a vertical query is finished, and all components have finished rendering
 
 ## Universal Search
 

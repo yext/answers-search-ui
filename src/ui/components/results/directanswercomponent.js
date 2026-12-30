@@ -42,7 +42,7 @@ export default class DirectAnswerComponent extends Component {
     this._userConfig = { ...config };
 
     /**
-     * Recieve updates from storage based on this index
+     * Receive updates from storage based on this index
      * @type {StorageKey}
      */
     this.moduleId = StorageKeys.DIRECT_ANSWER;
